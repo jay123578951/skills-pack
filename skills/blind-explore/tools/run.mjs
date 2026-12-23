@@ -83,7 +83,7 @@ ${cfg.roles.map(r => `- ${r.id}`).join('\n')}
 工作資料夾：${runDir}
 裡面的檔案（完整路徑）：
 ${copied.map(name => `- ${path.join(runDir, name)}`).join('\n')}
-現在時間：${now}（${cfg.timezone}）。紀錄裡的時間一律寫這個時區。截圖檔名裡的時間是 UTC，要換算。`
+現在時間：${now}（${cfg.timezone}）。紀錄裡的時間一律寫這個時區。瀏覽器自動存的檔案（page-*.yml 這類）檔名裡的時間是 UTC，要換算。`
 
 const mcpFile = path.join(segDir, 'mcp.json')
 const briefingFile = path.join(segDir, '探索員說明.md')
