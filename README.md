@@ -33,6 +33,12 @@ npx skills add jay123578951/skills-pack --skill antfu-upgrade-deps
 | [antfu-upgrade-deps](skills/antfu-upgrade-deps/SKILL.md) | 要升級專案的套件。升級完會先回報，不會自己 commit | `jay123578951/skills-pack` |
 | [security-review](https://github.com/jay123578951/specrun/blob/main/knowledge/common/skills/security-review/SKILL.md) | 寫登入、付款、使用者輸入或 API，要檢查安全問題 | `jay123578951/specrun` |
 
+### 測試
+
+| 名稱 | 什麼時候用 | 來源 |
+| --- | --- | --- |
+| [blind-explore](skills/blind-explore/SKILL.md) | 想知道系統好不好用。讓沒看過專案的 agent 只拿角色與目標，在測試站自己走一遍，再拿規格對答案。只能在 Claude Code 用，要自己打 `/blind-explore` 叫出來 | `jay123578951/skills-pack` |
+
 ### 畫面與圖表
 
 | 名稱 | 什麼時候用 | 來源 |

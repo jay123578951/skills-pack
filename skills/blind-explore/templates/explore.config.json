@@ -1,0 +1,19 @@
+{
+  "appUrl": "https://受測系統的首頁/",
+  "loginUrl": "https://登入頁的網址",
+  "loggedInCookie": "登入後系統才會發下的 cookie 名稱；沒有這種 cookie 就刪掉這行，改填 loggedInUrl",
+  "loginHint": "登入頁和系統不在同一個網站時填：登入後還要點哪裡才進得了系統。例：登入後請在入口首頁點進「請假系統」。同一個網站就刪掉這行",
+  "loggedInUrl": "登入後才到得了的網址（正規表示式）；有填 loggedInCookie 就刪掉這行",
+  "roles": [
+    { "id": "staff", "label": "員工", "account": "給登入的人看的帳號名稱，可不填" },
+    { "id": "manager", "label": "經理" }
+  ],
+  "timezone": "Asia/Taipei",
+  "locale": "zh-TW",
+  "viewport": "1440x900",
+  "playwrightFrom": "一個裝了 Playwright 的專案的 package.json 絕對路徑",
+  "runRoot": "~/explore-run-專案名稱",
+  "denyRead": ["受測專案 repo 的絕對路徑", "~/.claude"],
+  "extraDisallowedTools": [],
+  "setupDoc": "環境檢查發現缺東西時要給使用者看的安裝說明（路徑或網址），沒有就刪掉這行"
+}

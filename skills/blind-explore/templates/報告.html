@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>〔段名〕驗收報告</title>
+<style>
+  :root { --fg:#1f2937; --muted:#6b7280; --line:#e5e7eb; --bg:#fff; --soft:#f9fafb;
+          --red:#b91c1c; --amber:#b45309; --green:#15803d; --blue:#1d4ed8; }
+  * { box-sizing:border-box }
+  body { margin:0; font:16px/1.7 -apple-system,"PingFang TC","Noto Sans TC",sans-serif; color:var(--fg); background:var(--soft) }
+  main { max-width:1040px; margin:0 auto; padding:32px 24px 80px; background:var(--bg) }
+  h1 { font-size:26px; margin:0 0 4px }
+  h2 { font-size:21px; margin:40px 0 12px; padding-bottom:6px; border-bottom:2px solid var(--line) }
+  h3 { font-size:17px; margin:24px 0 8px }
+  .sub { color:var(--muted); margin:0 0 24px }
+  table { border-collapse:collapse; width:100%; margin:8px 0 16px; font-size:15px }
+  th,td { border:1px solid var(--line); padding:6px 10px; text-align:left; vertical-align:top }
+  th { background:var(--soft); font-weight:600; white-space:nowrap }
+  .stats { display:grid; grid-template-columns:repeat(5,1fr); gap:12px; margin:16px 0 }
+  .stat { border:1px solid var(--line); border-radius:8px; padding:12px }
+  .stat b { display:block; font-size:28px }
+  .stat span { color:var(--muted); font-size:14px }
+  .tag { display:inline-block; font-size:13px; font-weight:600; padding:1px 8px; border-radius:4px; color:#fff }
+  .t-block { background:#7f1d1d } .t-defect { background:var(--red) } .t-stuck { background:var(--amber) } .t-env { background:var(--muted) } .t-ok { background:var(--green) }
+  .card { border:1px solid var(--line); border-radius:8px; padding:12px 16px; margin:12px 0 }
+  .card h3 { margin-top:4px }
+  dl { display:grid; grid-template-columns:7em 1fr; gap:4px 12px; margin:8px 0 }
+  dt { color:var(--muted) } dd { margin:0 }
+  code { background:var(--soft); padding:1px 5px; border-radius:4px; font-size:14px }
+  img.shot { max-width:100%; border:1px solid var(--line); border-radius:6px; margin-top:8px }
+  details { margin:6px 0 } summary { cursor:pointer; color:var(--blue) }
+  .note { background:#fffbeb; border-left:4px solid var(--amber); padding:10px 14px; margin:12px 0 }
+  ol li, ul li { margin:4px 0 }
+</style>
+</head>
+<body><main>
+<h1>〔段名〕驗收報告</h1>
+<p class="sub">〔測試站〕　〔日期與起訖時間〕　探索員：沒看過專案資料的 agent，只拿到角色卡與目標卡</p>
+
+<div class="stats">
+  <div class="stat"><b>〔完成／未完成〕</b><span>〔目標走到哪裡〕</span></div>
+  <div class="stat"><b>0</b><span>阻斷與缺陷</span></div>
+  <div class="stat"><b>0</b><span>卡關（UX 建議）</span></div>
+  <div class="stat"><b>0</b><span>走不下去</span></div>
+  <div class="stat"><b>0 / 0</b><span>已知路線裡走到的</span></div>
+</div>
+<p>〔探索員用了幾分鐘、幾個操作、多少成本。過程中有沒有 console 錯誤與 4xx、5xx。〕</p>
+<div class="note">〔讀這份報告前要先知道的事：起點資料怎麼來的、這一段跟前幾段做法不同的地方〕</div>
+
+<h2>一、走完沒問題的部分</h2>
+<table>
+  <tr><th>#</th><th>角色</th><th>做了什麼</th><th>結果</th><th>截圖</th></tr>
+</table>
+
+<h2>二、中途遇到的問題</h2>
+<!-- 阻斷與缺陷，一筆一張卡 -->
+<div class="card">
+  <h3><span class="tag t-defect">缺陷</span>　〔一句話講問題〕</h3>
+  <dl>
+    <dt>重現步驟</dt><dd></dd>
+    <dt>該是怎樣</dt><dd>〔規格位置〕</dd>
+    <dt>實際怎樣</dt><dd></dd>
+    <dt>原因</dt><dd>〔程式位置，查得到才寫〕</dd>
+  </dl>
+  <img class="shot" src="截圖/〔檔名〕" alt="">
+</div>
+
+<h2>三、走不下去的地方</h2>
+
+<h2>四、UX 優化建議</h2>
+<!-- 從卡關整理，一筆一張卡 -->
+<div class="card">
+  <h3><span class="tag t-stuck">卡關</span>　〔一句話講哪裡讓人卡住〕</h3>
+  <dl>
+    <dt>探索員原本以為</dt><dd></dd>
+    <dt>實際上</dt><dd>〔系統照規格運作，規格位置〕</dd>
+    <dt>建議</dt><dd></dd>
+  </dl>
+</div>
+
+<h2>五、岔路與補測清單</h2>
+<table>
+  <tr><th>岔路</th><th>探索員選了哪條</th><th>沒走的</th><th>建議補測嗎</th><th>理由</th></tr>
+</table>
+
+<h2>六、附錄：探索員走過的路</h2>
+<table>
+  <tr><th>已知路線</th><th>走到了嗎</th><th>備註</th></tr>
+</table>
+
+<h2>七、這一段對做法的觀察</h2>
+<ul>
+  <li>〔答案卡哪裡寫錯、題目哪裡出錯、探索員哪裡誤判、工具出了什麼狀況〕</li>
+</ul>
+</main></body>
+</html>
